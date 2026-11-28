@@ -4,14 +4,21 @@
     {
       "id": "dev.bsr.profile",
       "name": "Build Ship Repeat",
-      "description": "Community profile fields for makers (monthly recurring revenue, active projects, shipped products) and referral invites: members ask, admins approve, the newcomer joins with a single-use link.",
+      "description": "Community features for makers: profile fields (monthly recurring revenue, active projects, shipped products), referral invites, and product channels with a product sheet that is announced in the channel on every update.",
       "author": {
         "name": "Build Ship Repeat",
         "url": "https://github.com/aligundogdu/tulpar-profile-bsr-plugin"
       },
       "channel": "community",
-      "latest": "1.1.1",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "url": "https://github.com/aligundogdu/tulpar-profile-bsr-plugin/releases/download/v1.2.0/plugin.zip",
+          "sha256": "988ac3f64fdb10a1573bfceacec890554f9745f34608a5e6f1d29d9727ac2739",
+          "minTulparVersion": "1.0.0",
+          "releasedAt": "2026-11-28"
+        },
         {
           "version": "1.1.1",
           "url": "https://github.com/aligundogdu/tulpar-profile-bsr-plugin/releases/download/v1.1.1/plugin.zip",
