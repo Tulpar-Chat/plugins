@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "plugins": [
     {
       "id": "dev.bsr.profile",
@@ -10,6 +10,7 @@
         "url": "https://github.com/aligundogdu/tulpar-profile-bsr-plugin"
       },
       "channel": "community",
+      "trustTier": "reviewed",
       "latest": "1.2.0",
       "versions": [
         {
