@@ -11,8 +11,15 @@
       },
       "channel": "community",
       "trustTier": "reviewed",
-      "latest": "1.4.0",
+      "latest": "1.4.1",
       "versions": [
+        {
+          "version": "1.4.1",
+          "url": "https://github.com/aligundogdu/tulpar-profile-bsr-plugin/releases/download/v1.4.1/plugin.zip",
+          "sha256": "54d6c2f21d2327690e1d829be2d8afd6d5c00f4d5952aab65d6f1593a085f7af",
+          "minTulparVersion": "1.0.0",
+          "releasedAt": "2026-11-29"
+        },
         {
           "version": "1.4.0",
           "url": "https://github.com/aligundogdu/tulpar-profile-bsr-plugin/releases/download/v1.4.0/plugin.zip",
