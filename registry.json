@@ -98,6 +98,7 @@
         "url": "https://github.com/aligundogdu/tulpar-google-meet-plugin"
       },
       "channel": "official",
+      "trustTier": "reviewed",
       "license": "MIT",
       "latest": "1.1.0",
       "versions": [
