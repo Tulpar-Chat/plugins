@@ -4,14 +4,21 @@
     {
       "id": "dev.bsr.super-thanks",
       "name": "Süper Teşekkür",
-      "description": "A scarce, deliberate thank you for a message. Three a day, and the total shows on the receiver's profile.",
+      "description": "Thank someone for an idea that helped you. The message carries a badge, and every channel lists its valuable ideas.",
       "author": {
         "name": "Build Ship Repeat",
         "url": "https://github.com/aligundogdu/tulpar-super-thanks-plugin"
       },
       "channel": "community",
-      "latest": "1.0.0",
+      "trustTier": "reviewed",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "url": "https://github.com/aligundogdu/tulpar-super-thanks-plugin/releases/download/v1.1.0/plugin.zip",
+          "sha256": "dbde54927fc6691e2726b958b155e30f01fa1107f203d350312be39a1f1c2667",
+          "minTulparVersion": "1.0.0"
+        },
         {
           "version": "1.0.0",
           "url": "https://github.com/aligundogdu/tulpar-super-thanks-plugin/releases/download/v1.0.0/plugin.zip",
